@@ -1,0 +1,83 @@
+.body{
+   
+    background-color: rgb(209, 191, 225);
+}
+.nav{
+    display: flex;
+    align-items: center;
+    background-color: black;
+    color: aliceblue;
+   
+    margin: 0 auto;
+}
+.nav-start{
+    margin-left: 20px;
+}
+
+button{
+    width: 300px;
+    margin-left: 300px;
+    text-align: end;
+    font-size: larger;
+}
+.nav-list{
+    display: flex;
+   
+     margin-left: 260px;
+}
+.list{
+    margin: 20px;
+    
+}
+
+.section-center{
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.section{
+    background-color: rgb(201, 176, 223);
+    
+}
+.section-nav{
+    text-align: center;
+    color: rgb(113, 66, 207);
+}
+.Card{
+    background-color:white ;
+    border: 1px solid rgb(80, 80, 109);
+    width: 280px;
+    padding: 10px;
+    margin: 4px;
+    
+}
+
+.img-1{
+    width: 250px;
+    border-radius: 2px;
+}
+
+.img-2{
+    width: 100px;
+    border-radius: 2px;
+}
+.c1{
+    display: flex;
+}
+.c1-1{
+    margin-left: 20px;
+}
+
+.c2{
+    display: flex;
+}
+.c3{
+    margin-left: 20px;
+}
+
+
+footer{
+    margin-top: 30px;
+    text-align: center;
+    font-size: 8px;
+}
