@@ -14,7 +14,7 @@
     margin-left: 20px;
 }
 
-button{
+.btn-2{
     width: 300px;
     margin-left: 300px;
     text-align: end;
@@ -80,4 +80,105 @@ footer{
     margin-top: 30px;
     text-align: center;
     font-size: 8px;
+}
+ 
+.amazon{
+    text-align: center;
+    font-size: larger;
+}
+
+
+.hw{
+    background-color: rgb(186, 221, 210);
+}
+.hw-1{
+    padding: 5px;
+    background-color: rgb(186, 221, 210);
+    border-radius: 20px;
+    margin-top: 100px;
+}
+
+
+.nav1{
+
+    
+    text-align: center;
+    background-color: beige;  
+    border-radius: 10px; 
+ 
+}
+.nav1{
+     color: blue;
+
+}
+.nav2{
+    color: brown;
+}
+
+.pnd0{
+    display: flex;
+     
+    padding: 50px;
+    text-align: justify;
+    line-height: 22px;
+}
+
+.pnd{
+    border-radius: 20px;
+     
+     border: 1px solid;
+ }
+
+.pnd1{
+ 
+    background-color: darkgrey;
+  
+}
+
+
+
+.pnd2{
+   
+     margin-left: 20px ;
+    background-color: rgb(201, 166, 151);
+}
+
+.pnd3{
+  
+    margin-left: 20px;
+    background-color: rgb(220, 199, 215);
+    
+}
+.h3-1{
+    margin: 20px;
+    color: rgb(53, 59, 105);
+}
+.p1{
+    margin: 20px;
+    color: rgb(46, 56, 9);
+}
+.btn{
+    margin: 20px;
+    color: rgb(235, 228, 228);
+    background-color: rgb(114, 80, 183);
+    transition: 0.5s ;
+    border: 1px dashed rgb(18, 12, 12);
+    text-align: center;
+}
+
+button:hover{
+    color: rgb(152, 100, 100);
+    background-color: rgb(159, 175, 159);
+
+}
+.center{
+    height: 10px;
+    background-color: brown;
+    margin-top: 20px;
+}
+footer{
+    text-align: end;
+    font-size: 10px;
+    
+
 }
